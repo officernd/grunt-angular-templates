@@ -28,10 +28,10 @@
     "test": "./node_modules/.bin/grunt"
   },
   "dependencies": {
-    "html-minifier": "~2.1.2"
+    "html-minifier": "~5.5.3"
   },
   "devDependencies": {
-    "grunt": "~0.4.0",
+    "grunt": "~1.6.3",
     "grunt-cli": "~0.1.6",
     "grunt-contrib-cssmin": "~0.14.0",
     "grunt-contrib-clean": "~0.7.0",
